@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lpk5aWpf/1.0.0": {
+        "runtime": {
+          "Lpk5aWpf.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lpk5aWpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
